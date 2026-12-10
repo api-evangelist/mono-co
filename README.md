@@ -93,7 +93,43 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mono Co Agentic Access](https://apis.io/agentic-access/mono-co/mono-co-agentic-access/)
+- [Mono Agentic Access](https://apis.io/agentic-access/mono-co/mono-co-agentic-access/)
+
+#### JSON Schema (25)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/mono-co/mono-co-account/)
+- [AccountDetails](https://apis.io/schemas/mono-co/mono-co-account-details/)
+- [AccountNumberLookupRequest](https://apis.io/schemas/mono-co/mono-co-account-number-lookup-request/)
+- [Asset](https://apis.io/schemas/mono-co/mono-co-asset/)
+- [Balance](https://apis.io/schemas/mono-co/mono-co-balance/)
+- [BvnInitiateRequest](https://apis.io/schemas/mono-co/mono-co-bvn-initiate-request/)
+- [CreateCustomerRequest](https://apis.io/schemas/mono-co/mono-co-create-customer-request/)
+- [CreditworthinessRequest](https://apis.io/schemas/mono-co/mono-co-creditworthiness-request/)
+- [CreditworthinessResponse](https://apis.io/schemas/mono-co/mono-co-creditworthiness-response/)
+- [Customer](https://apis.io/schemas/mono-co/mono-co-customer/)
+- [ExchangeTokenRequest](https://apis.io/schemas/mono-co/mono-co-exchange-token-request/)
+- [ExchangeTokenResponse](https://apis.io/schemas/mono-co/mono-co-exchange-token-response/)
+- [Identity](https://apis.io/schemas/mono-co/mono-co-identity/)
+- [Income](https://apis.io/schemas/mono-co/mono-co-income/)
+- [InitiateAccountRequest](https://apis.io/schemas/mono-co/mono-co-initiate-account-request/)
+- [InitiateAccountResponse](https://apis.io/schemas/mono-co/mono-co-initiate-account-response/)
+- [InitiateMandateRequest](https://apis.io/schemas/mono-co/mono-co-initiate-mandate-request/)
+- [InitiateMandateResponse](https://apis.io/schemas/mono-co/mono-co-initiate-mandate-response/)
+- [InitiatePaymentRequest](https://apis.io/schemas/mono-co/mono-co-initiate-payment-request/)
+- [InitiatePaymentResponse](https://apis.io/schemas/mono-co/mono-co-initiate-payment-response/)
+- [PaymentStatus](https://apis.io/schemas/mono-co/mono-co-payment-status/)
+- [Statement](https://apis.io/schemas/mono-co/mono-co-statement/)
+- [StatusMessage](https://apis.io/schemas/mono-co/mono-co-status-message/)
+- [Transaction](https://apis.io/schemas/mono-co/mono-co-transaction/)
+- [TransactionList](https://apis.io/schemas/mono-co/mono-co-transaction-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mono Co Context](https://apis.io/jsonld/mono-co/mono-co-context/)
 
 #### Collections (8)
 
@@ -108,30 +144,36 @@ Postman and Open Collection request collections.
 - [Mono Account Information Identity and Income API](https://apis.io/collections/mono-co/open-mono-co-identity-and-income-api/)
 - [Mono Account Information Transactions and Statements API](https://apis.io/collections/mono-co/open-mono-co-transactions-and-statements-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Mono API Rules](https://apis.io/rules/mono-co/mono-co-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mono Co Authentication](https://apis.io/security/mono-co/mono-co-authentication/)
-- [Mono Co Domain Security](https://apis.io/security/mono-co/mono-co-domain-security/)
+- [Mono Authentication](https://apis.io/security/mono-co/mono-co-authentication/)
+- [Mono Domain Security](https://apis.io/security/mono-co/mono-co-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Mono Co Plans Pricing](https://apis.io/plans/mono-co/mono-co-plans-pricing/)
+- [Mono Plans Pricing](https://apis.io/plans/mono-co/mono-co-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Mono Co Rate Limits](https://apis.io/rate-limits/mono-co/mono-co-rate-limits/)
+- [Mono Rate Limits](https://apis.io/rate-limits/mono-co/mono-co-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Mono Co Finops](https://apis.io/finops/mono-co/mono-co-finops/)
+- [Mono Finops](https://apis.io/finops/mono-co/mono-co-finops/)
 
 ## Where to find this API
 
@@ -139,24 +181,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://mono.co)
 - [Documentation](https://docs.mono.co)
+- [Getting started](https://docs.mono.co/docs/quickstart)
 - [Pricing](https://mono.co/pricing)
+- [Support](https://support.mono.co/)
+- [Changelog](https://docs.mono.co/docs/changelog)
 - [Blog](https://mono.co/blog)
 - [GitHub](https://github.com/withmono)
+- [Status](https://status.mono.co)
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 38.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 44.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 26.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -166,8 +212,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -179,8 +225,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.4** — Banking & Open Finance
+**Regulatory alignment 4.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mono-co/](https://apis.io/providers/mono-co/).
 
